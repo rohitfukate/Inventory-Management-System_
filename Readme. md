@@ -1,0 +1,58 @@
+# Inventory Management System
+
+A full-stack Inventory Management System with:
+
+- **Backend:** Django + Django REST Framework + PostgreSQL
+- **Frontend:** Next.js + React + Tailwind CSS
+- **Authentication:** JWT (Register/Login)
+- **Dashboard:** Live data visualization with auto-refresh
+- **Deployment:** Backend on Render, Frontend on Vercel
+
+---
+
+## 🌐 Live Demo
+
+- **Frontend (UI):** [https://<your-vercel-project>.vercel.app](https://<your-vercel-project>.vercel.app)  
+- **Backend (API):** [https://<your-render-service>.onrender.com](https://<your-render-service>.onrender.com)  
+
+> All CRUD operations and dashboard updates work on the live deployment.
+
+---
+
+## 📂 Project Structure
+
+
+---
+
+## ⚡ Features
+
+1. **Full CRUD**
+   - Create, Read, Update, Delete products
+   - Works on **UI** and **REST API**
+2. **Authentication**
+   - Register & Login via JWT
+   - Secure API endpoints
+3. **Dashboard**
+   - Total products
+   - Total inventory value
+   - Top products by quantity
+   - Auto-refresh on CRUD
+4. **Responsive UI**
+   - Built with Tailwind CSS
+5. **Live Deployment**
+   - Backend on Render
+   - Frontend on Vercel
+
+---
+
+## 🛠️ Backend Setup (Local)
+
+```bash
+cd backend
+python -m venv venv
+source venv/bin/activate   # Linux/Mac
+venv\Scripts\activate      # Windows
+pip install -r requirements.txt
+# Configure PostgreSQL or Supabase URL in settings
+python manage.py migrate
+python manage.py runserver
